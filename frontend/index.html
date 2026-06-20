@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LipNet AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🎤 Lip Reading AI</h1>
+
+        <p class="subtitle">
+            Upload a video and convert lip movements into text
+        </p>
+
+        <div class="upload-section">
+
+            <input
+                type="file"
+                id="videoInput"
+                accept="video/*"
+            >
+
+            <video
+                id="preview"
+                controls
+                style="display:none;"
+            ></video>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="predictBtn">
+                Predict Speech
+            </button>
+
+            <button id="showVideosBtn">
+                Show Uploaded Videos
+            </button>
+
+        </div>
+
+        <div
+            id="loader"
+            style="display:none;"
+        >
+            Processing Video...
+        </div>
+
+        <div id="result">
+            Prediction will appear here
+        </div>
+
+        <hr>
+
+        <h2>Uploaded Videos</h2>
+
+        <div id="videoGallery">
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

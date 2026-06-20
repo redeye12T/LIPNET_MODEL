@@ -1,0 +1,17 @@
+**pycache**/
+*.pyc
+*.pyo
+
+venv/
+.venv/
+env/
+
+node_modules/
+
+logs/
+*.log
+
+.DS_Store
+.env
+
+.ipynb_checkpoints/

@@ -1,0 +1,9 @@
+fastapi==0.137.1
+uvicorn==0.49.0
+tensorflow==2.21.0
+numpy==2.4.6
+opencv-python-headless==4.13.0.92
+imageio==2.37.3
+python-multipart==0.0.32
+pydantic==2.13.4
+typing_extensions==4.15.0
